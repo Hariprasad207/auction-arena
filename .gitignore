@@ -1,38 +1,24 @@
-
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-
-# Java / Maven
-target/
-*.class
-*.jar
-*.war
-.mvn/wrapper/maven-wrapper.jar
-
-# Node / React
-node_modules/
-dist/
-.vite/
-coverage/
-npm-debug.log*
-
-# IDE
-.idea/
-.vscode/
-*.iml
-
-# Operating systems
-.DS_Store
-Thumbs.db
-desktop.ini
-
 # Logs
+logs
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# Temporary files
-*.tmp
-*.swp
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
