@@ -1,55 +1,16 @@
+# React + Vite
 
-# IPL Auction Arena
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-A multiplayer cricket auction simulation platform where users
-create custom teams, join auction rooms and participate in
-real-time player auctions.
+Currently, two official plugins are available:
 
-## Technology Stack
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-### Frontend
-- React
-- JavaScript
-- Vite
-- Material UI
+## React Compiler
 
-### Backend
-- Java
-- Spring Boot
-- Spring Security
-- Spring Data JPA
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Database
-- PostgreSQL
-- Flyway
+## Expanding the ESLint configuration
 
-### Real-time
-- Spring WebSocket
-- STOMP
-
-### Voice
-- LiveKit / WebRTC
-
-## Repository Structure
-
-- frontend/ - React application
-- backend/ - Spring Boot application
-- database/ - Database documentation and scripts
-- infrastructure/ - Docker and infrastructure configuration
-- docs/ - Project documentation
-
-## Development Status
-
-Currently in the foundation and project setup phase.
-
-## Development Rules
-
-- Use feature branches for development.
-- Submit pull requests to develop.
-- Do not push directly to main.
-- All changes must pass the agreed checks.
-- Never commit secrets or environment files.
-
-## License
-
-To be decided.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
